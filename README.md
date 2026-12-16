@@ -140,11 +140,11 @@ I particularly enjoy projects where I can work on the **architecture and interna
 ## 🎥 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Sécuriser ses actions avec les Policies en Rust #backend #developpementweb #laravel](https://www.youtube.com/shorts/oyTp8HcaxD8)
 - [Découverte de Laravel avec Rust](https://www.youtube.com/watch?v=MdLG9b55g9E)
 - [Diffusion en direct de Houssam](https://www.youtube.com/watch?v=lPh2pceboL0)
 - [Créer un Jeu du Morpion &lpar;Tic-Tac-Toe&rpar; avec HTML, CSS et JavaScript - Tutoriel Débutant](https://www.youtube.com/watch?v=Dqc5sTv82nc)
 - [Chatbot Maison Ft. Ollama, Bun, Express, Vue, DaisyUI, Marked.js](https://www.youtube.com/watch?v=2LGainhJJok)
-- [AdonisJS 6 : Système d&#39;autorisation et rôle [Re-upload soucis de montage]](https://www.youtube.com/watch?v=yqoqNe-NIYc)
 <!-- YOUTUBE:END -->
 
 
